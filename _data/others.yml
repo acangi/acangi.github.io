@@ -310,9 +310,9 @@
   publication_page: false
 - title: Improving Predictive Capability in REHEDS Simulations with Fast, Accurate,
     and Consistent Non-Equilibrium Material Properties
-  author: Stephanie B. Hansen; Andrew Baczewski; Thomas Gomez; Thomas Hentschel; Christopher
-    Jennings; Alina Kononov; Taisuke Nagayama; Kelsey Adler; Attila Cangi; Kyle Cochrane;
-    Brian Robinson; André Schleife
+  author: Stephanie B. Hansen; Andrew Baczewski; Thomas Gomez; Thomas W. Hentschel;
+    Christopher Jennings; Alina Kononov; Taisuke Nagayama; Kelsey Adler; Attila Cangi;
+    Kyle Cochrane; Brian Robinson; André Schleife
   year: 2022
   date: '2022-09-01'
   journal: OSTI OAI (U.S. Dep. Energy Off. Sci. Tech. Inf.)
@@ -439,7 +439,7 @@
   google_scholar_id: M84yoJgAAAAJ:5qfkUJPXOUwC
   publication_page: false
 - title: Effects of electron-ion collisions on stopping powers in warm dense matter.
-  author: Thomas Hentschel; Alina Kononov; Andrew Baczewski; Attila Cangi; Stephanie
+  author: Thomas W. Hentschel; Alina Kononov; Andrew Baczewski; Attila Cangi; Stephanie
     B. Hansen
   year: 2022
   date: '2022-02-01'
@@ -495,7 +495,7 @@
   google_scholar_id: M84yoJgAAAAJ:i2xiXl-TujoC
   publication_page: false
 - title: Eﬀects of electron-ion collisions on stopping powers in warm dense matter.
-  author: Thomas Hentschel; Alina Kononov; Andrew Baczewski; Attila Cangi; Stephanie
+  author: Thomas W. Hentschel; Alina Kononov; Andrew Baczewski; Attila Cangi; Stephanie
     B. Hansen
   year: 2021
   date: '2021-11-01'
@@ -532,7 +532,7 @@
   google_scholar_id: M84yoJgAAAAJ:-FonjvnnhkoC
   publication_page: false
 - title: Comparison of DFT-based methods for electronic stopping in warm dense aluminum.
-  author: Alina Kononov; Thomas Hentschel; Attila Cangi; Andrew Baczewski; Stephanie
+  author: Alina Kononov; Thomas W. Hentschel; Attila Cangi; Andrew Baczewski; Stephanie
     B. Hansen
   year: 2021
   date: '2021-03-01'
@@ -587,7 +587,7 @@
   publication_page: false
 - title: 'Collisions and Correlations in Warm Dense Matter: effects on electronic
     stopping.'
-  author: Thomas Hentschel; Stephanie B. Hansen; Attila Cangi; Alina Kononov; Andrew
+  author: Thomas W. Hentschel; Stephanie B. Hansen; Attila Cangi; Alina Kononov; Andrew
     Baczewski
   year: 2020
   date: '2020-11-01'
@@ -643,7 +643,7 @@
   google_scholar_id: M84yoJgAAAAJ:ZuybSZzF8UAC
   publication_page: false
 - title: Collisions and Correlation Effects in Warm Dense Matter
-  author: Thomas Hentschel; Attila Cangi; Andrew Baczewski; Stephanie B. Hansen
+  author: Thomas W. Hentschel; Attila Cangi; Andrew Baczewski; Stephanie B. Hansen
   year: 2020
   date: '2020-01-01'
   journal: APS Div. Plasma Phys. Meet. Abstr.
@@ -733,7 +733,7 @@
   arxiv_ids: []
   publication_page: false
 - title: Modifying the Random Phase Approximation for the Average Atom
-  author: Thomas Hentschel; Stephanie B. Hansen; Attila Cangi; Andrew Baczewski
+  author: Thomas W. Hentschel; Stephanie B. Hansen; Attila Cangi; Andrew Baczewski
   year: 2019
   date: '2019-01-01'
   journal: APS
