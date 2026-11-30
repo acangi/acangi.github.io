@@ -107,7 +107,7 @@
     "doi": "10.1103/physrevb.109.l241112",
     "url": "https://doi.org/10.1103/physrevb.109.l241112",
     "type": "journal",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevB.109.L241112"
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevB.109.L241112"
   },
   {
     "title": "Machine learning-driven structure prediction for iron hydrides",
@@ -187,7 +187,7 @@
     "doi": "10.1103/physrevresearch.5.033162",
     "url": "https://doi.org/10.1103/physrevresearch.5.033162",
     "type": "journal",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevResearch.5.033162"
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevResearch.5.033162"
   },
   {
     "title": "Predicting electronic structures at any length scale with machine learning",
@@ -277,7 +277,7 @@
     "doi": "10.1103/physrevresearch.5.013049",
     "url": "https://doi.org/10.1103/physrevresearch.5.013049",
     "type": "journal",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevResearch.5.013049"
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevResearch.5.013049"
   },
   {
     "title": "Training-free hyperparameter optimization of neural networks for electronic structures in matter",
@@ -297,7 +297,7 @@
     "doi": "10.1103/physrevresearch.4.043033",
     "url": "https://doi.org/10.1103/physrevresearch.4.043033",
     "type": "journal",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevResearch.4.043033"
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevResearch.4.043033"
   },
   {
     "title": "Ab initio study of shock-compressed copper",
@@ -327,7 +327,7 @@
     "doi": "10.1103/physrevresearch.4.023055",
     "url": "https://doi.org/10.1103/physrevresearch.4.023055",
     "type": "journal",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevResearch.4.023055"
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevResearch.4.023055"
   },
   {
     "title": "Deep dive into machine learning density functional theory for materials science and chemistry",
@@ -367,7 +367,7 @@
     "doi": "10.1103/physrevb.105.035134",
     "url": "https://doi.org/10.1103/physrevb.105.035134",
     "type": "journal",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevB.105.035134"
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevB.105.035134"
   },
   {
     "title": "Thermal excitation signals in the inhomogeneous warm dense electron gas",
@@ -417,7 +417,7 @@
     "doi": "10.1103/physrevb.104.035120",
     "url": "https://doi.org/10.1103/physrevb.104.035120",
     "type": "journal",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevB.104.035120"
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevB.104.035120"
   },
   {
     "title": "First-principles modeling of plasmons in aluminum under ambient and extreme conditions",
@@ -447,7 +447,7 @@
     "doi": "10.1103/physreva.96.062508",
     "url": "https://doi.org/10.1103/physreva.96.062508",
     "type": "journal",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevA.96.062508"
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevA.96.062508"
   },
   {
     "title": "Reduced-density-matrix-functional theory at finite temperature: Theoretical foundations",
@@ -497,7 +497,7 @@
     "doi": "10.1103/physrevb.89.220102",
     "url": "https://doi.org/10.1103/physrevb.89.220102",
     "type": "journal",
-    "pdf": "http://link.aps.org/pdf/10.1103/PhysRevB.89.220102"
+    "pdf": "https://link.aps.org/pdf/10.1103/PhysRevB.89.220102"
   },
   {
     "title": "Potential functionals versus density functionals",

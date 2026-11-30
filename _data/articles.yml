@@ -224,7 +224,7 @@
   source_type: journal
   doi: https://doi.org/10.1103/physrevb.109.l241112
   href: https://doi.org/10.1103/physrevb.109.l241112
-  pdf: http://link.aps.org/pdf/10.1103/PhysRevB.109.L241112
+  pdf: https://link.aps.org/pdf/10.1103/PhysRevB.109.L241112
   path: https://doi.org/10.1103/physrevb.109.l241112
   kind: article
   journal_ref: null
@@ -373,7 +373,7 @@
   source_type: journal
   doi: https://doi.org/10.1103/physrevresearch.5.033162
   href: https://doi.org/10.1103/physrevresearch.5.033162
-  pdf: http://link.aps.org/pdf/10.1103/PhysRevResearch.5.033162
+  pdf: https://link.aps.org/pdf/10.1103/PhysRevResearch.5.033162
   path: https://doi.org/10.1103/physrevresearch.5.033162
   kind: article
   journal_ref: null
@@ -548,7 +548,7 @@
   source_type: journal
   doi: https://doi.org/10.1103/physrevresearch.5.013049
   href: https://doi.org/10.1103/physrevresearch.5.013049
-  pdf: http://link.aps.org/pdf/10.1103/PhysRevResearch.5.013049
+  pdf: https://link.aps.org/pdf/10.1103/PhysRevResearch.5.013049
   path: https://doi.org/10.1103/physrevresearch.5.013049
   kind: article
   journal_ref: null
@@ -588,7 +588,7 @@
   source_type: journal
   doi: https://doi.org/10.1103/physrevresearch.4.043033
   href: https://doi.org/10.1103/physrevresearch.4.043033
-  pdf: http://link.aps.org/pdf/10.1103/PhysRevResearch.4.043033
+  pdf: https://link.aps.org/pdf/10.1103/PhysRevResearch.4.043033
   path: https://doi.org/10.1103/physrevresearch.4.043033
   kind: article
   journal_ref: null
@@ -646,7 +646,7 @@
   source_type: journal
   doi: https://doi.org/10.1103/physrevresearch.4.023055
   href: https://doi.org/10.1103/physrevresearch.4.023055
-  pdf: http://link.aps.org/pdf/10.1103/PhysRevResearch.4.023055
+  pdf: https://link.aps.org/pdf/10.1103/PhysRevResearch.4.023055
   path: https://doi.org/10.1103/physrevresearch.4.023055
   kind: article
   journal_ref: null
@@ -723,7 +723,7 @@
   source_type: journal
   doi: https://doi.org/10.1103/physrevb.105.035134
   href: https://doi.org/10.1103/physrevb.105.035134
-  pdf: http://link.aps.org/pdf/10.1103/PhysRevB.105.035134
+  pdf: https://link.aps.org/pdf/10.1103/PhysRevB.105.035134
   path: https://doi.org/10.1103/physrevb.105.035134
   kind: article
   journal_ref: null
@@ -818,7 +818,7 @@
   source_type: journal
   doi: https://doi.org/10.1103/physrevb.104.035120
   href: https://doi.org/10.1103/physrevb.104.035120
-  pdf: http://link.aps.org/pdf/10.1103/PhysRevB.104.035120
+  pdf: https://link.aps.org/pdf/10.1103/PhysRevB.104.035120
   path: https://doi.org/10.1103/physrevb.104.035120
   kind: article
   journal_ref: null
@@ -878,7 +878,7 @@
   source_type: journal
   doi: https://doi.org/10.1103/physreva.96.062508
   href: https://doi.org/10.1103/physreva.96.062508
-  pdf: http://link.aps.org/pdf/10.1103/PhysRevA.96.062508
+  pdf: https://link.aps.org/pdf/10.1103/PhysRevA.96.062508
   path: https://doi.org/10.1103/physreva.96.062508
   kind: article
   journal_ref: null
@@ -971,7 +971,7 @@
   source_type: journal
   doi: https://doi.org/10.1103/physrevb.89.220102
   href: https://doi.org/10.1103/physrevb.89.220102
-  pdf: http://link.aps.org/pdf/10.1103/PhysRevB.89.220102
+  pdf: https://link.aps.org/pdf/10.1103/PhysRevB.89.220102
   path: https://doi.org/10.1103/physrevb.89.220102
   kind: article
   journal_ref: null

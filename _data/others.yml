@@ -486,7 +486,7 @@
   source_type: conference
   doi: https://doi.org/10.25080/majora-212e5952-006
   href: https://doi.org/10.25080/majora-212e5952-006
-  pdf: http://conference.scipy.org/proceedings/scipy2022/pdfs/Timothy_Callow.pdf
+  pdf: https://conference.scipy.org/proceedings/scipy2022/pdfs/Timothy_Callow.pdf
   path: https://doi.org/10.25080/majora-212e5952-006
   kind: proceedings
   journal_ref: null

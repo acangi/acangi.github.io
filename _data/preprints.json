@@ -1,5 +1,15 @@
 [
   {
+    "title": "Machine-learned electron densities for self-consistent field calculations in plane-wave Kohn-Sham density functional theory",
+    "year": 2026,
+    "authors": "Zakaria Elabid, Thomas D. K\u00fchne, Attila Cangi",
+    "venue": "arXiv",
+    "doi": "",
+    "url": "http://arxiv.org/abs/2611.36958v1",
+    "type": "preprint",
+    "pdf": "http://arxiv.org/pdf/2611.36958v1.pdf"
+  },
+  {
     "title": "MANDALA: An E(3)-Equivariant Graph Neural Network Framework for Learning Electronic-Structure Operators with Observable Guidance",
     "year": 2026,
     "authors": "Bartosz Brzoza, Wiktoria Szopa, Zakaria Elabid, Vincent Martinetto, Varadarajan Rengaraj, Mani Lokamani, Thomas D. K\u00fchne, Attila Cangi",
