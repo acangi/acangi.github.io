@@ -84,7 +84,7 @@
   publication_page: false
 - title: 'Data publication: Scalable Machine Learning Model for Energy Decomposition
     Analysis in Aqueous Systems'
-  author: Tahmasbi, Hossein; Beerbaum, Michael; Brzoza, Bartosz; Attila Cangi; Thomas
+  author: Tahmasbi, Hossein; Michael Beerbaum; Bartosz Brzoza; Attila Cangi; Thomas
     D. Kühne
   year: 2025
   date: '2025-12-02'
@@ -102,8 +102,8 @@
   publication_page: false
 - title: Scalable Machine Learning Model for Energy Decomposition Analysis in Aqueous
     Systems
-  author: Tahmasbi, Hossein; Beerbaum, Michael; Thomas D. Kühne; Brzoza, Bartosz;
-    Attila Cangi
+  author: Tahmasbi, Hossein; Michael Beerbaum; Thomas D. Kühne; Bartosz Brzoza; Attila
+    Cangi
   year: 2025
   date: '2025-01-01'
   journal: AIP Publ.
@@ -120,7 +120,7 @@
   google_scholar_id: M84yoJgAAAAJ:nZcligLrVowC
   publication_page: false
 - title: Supplementary materials
-  author: Admin, AIP; Tahmasbi, Hossein; Beerbaum, Michael; Brzoza, Bartosz; Attila
+  author: Admin, AIP; Tahmasbi, Hossein; Michael Beerbaum; Bartosz Brzoza; Attila
     Cangi; Thomas D. Kühne
   year: 2025
   date: '2025-01-01'
@@ -291,8 +291,8 @@
 - title: Quantum-Accurate Multiscale Modeling of Shock Hugoniots, Ramp Compression
     Paths, Structural and Magnetic Phase Transitions, and Transport Properties in
     Highly Compressed Metals
-  author: Svetoslav Nikolov; Attila Cangi; Julien Tranchida; Andrew Rohskopf; M. P.
-    Desjarlais; Mitchell A. Wood
+  author: Svetoslav V. Nikolov; Attila Cangi; Julien Tranchida; Andrew Rohskopf; M.
+    P. Desjarlais; Mitchell A. Wood
   year: 2022
   date: '2022-09-21'
   journal: OSTI OAI (U.S. Dep. Energy Off. Sci. Tech. Inf.)
@@ -512,6 +512,25 @@
   journal_ref: null
   arxiv_ids: []
   google_scholar_id: M84yoJgAAAAJ:ClCfbGk0d_YC
+  publication_page: false
+- title: Accelerating Finite-Temperature Kohn-Sham Density Functional Theory with
+    Deep Neural Networks
+  author: J. Ellis; Lenz Fielder; Gabriel A Popoola; Normand A. Modine; John Stephens;
+    Attila Cangi; Aidan Thompson; Sivasankaran Rajamanickam
+  year: 2021
+  date: '2021-06-01'
+  journal: OSTI OAI (U.S. Dep. Energy Off. Sci. Tech. Inf.)
+  booktitle: null
+  note: Technical report
+  source_type: repository
+  doi: https://doi.org/10.2172/1817970
+  href: https://doi.org/10.2172/1817970
+  pdf: https://www.osti.gov/servlets/purl/1817970
+  path: https://doi.org/10.2172/1817970
+  kind: report
+  journal_ref: null
+  arxiv_ids: []
+  google_scholar_id: M84yoJgAAAAJ:1yQoGdGgb4wC
   publication_page: false
 - title: An Introduction to the Materials Learning Algorithms Package (MALA).
   author: Lenz Fiedler; Austin Ellis; Sivasankaran Rajamanickam; Attila Cangi
