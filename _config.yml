@@ -274,6 +274,11 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  # Unlisted talk decks: reachable by direct address only, kept out of the sitemap.
+  - scope:
+      path: "talks"
+    values:
+      sitemap: false
   # Pages without `description:` in their own front matter would otherwise reuse
   # the site description, so every result snippet would read the same. These
   # defaults are deliberately page-specific and use `seo_description`, which is
@@ -314,7 +319,7 @@ sass:
 
 jekyll-minifier:
   compress_javascript: false # set to false since we are using terser as the js minifier
-  exclude: ["robots.txt", "assets/js/search/*.js"]
+  exclude: ["robots.txt", "assets/js/search/*.js", "talks/**/*"]
 
 # -----------------------------------------------------------------------------
 # Terser
